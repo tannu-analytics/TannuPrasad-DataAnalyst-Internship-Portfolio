@@ -77,7 +77,7 @@ I enjoy working with data, solving problems, and developing analytical solutions
 
 My final presentation developed during Task 4 is included in this portfolio.
 
-**Presentation:** [View Task 4 Final Presentation](ApexPlanet_Task4_Final_Presentation.pptx)
+**Presentation:** https://drive.google.com/file/d/1YUqrmyxKd6nVCqyd1isIZN_GfyO0UjKi/view?usp=sharing
 
 ## Acknowledgement
 
