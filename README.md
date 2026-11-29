@@ -56,22 +56,28 @@ I enjoy working with data, solving problems, and developing analytical solutions
 
 ## Technical Skills
 
-- **Programming:** Python
-- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
-- **Database:** MySQL, SQL
-- **Data Visualization:** Power BI, Looker Studio
-- **Tools:** VS Code, GitHub, Excel
+- Python
+- SQL
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Power BI
+- Microsoft Excel
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Statistical Analysis
+- Customer Segmentation (RFM)
+
+
 
 ## Key Learnings
 
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- Writing SQL queries.
-- Customer segmentation and RFM analysis.
-- Dashboard creation and KPI analysis.
-- Statistical validation and hypothesis testing.
-- Business storytelling and presentation skills.
-- Project documentation and version control using GitHub.
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
+- Writing SQL queries
+- Building interactive dashboards
+- Customer segmentation and analysis
+- Hypothesis testing and statistical interpretation
+- Presenting business insights through data
 
 ## Final Presentation
 
