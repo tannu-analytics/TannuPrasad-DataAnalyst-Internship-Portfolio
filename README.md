@@ -96,3 +96,12 @@ I sincerely thank ApexPlanet Software Pvt. Ltd. for providing this opportunity t
 **Tannu Prasad**
 
 [LinkedIn Profile](https://www.linkedin.com/in/tannu-prasad-0357712a4/)
+
+
+## Contact
+
+- **Name:** Tannu Prasad
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/tannu-prasad-0357712a4/)
+- **GitHub:** [View my GitHub Profile](https://github.com/tannu-analytics)
+
+Feel free to connect with me for collaboration and learning opportunities!
